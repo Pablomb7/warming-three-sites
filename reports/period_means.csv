@@ -1,0 +1,9 @@
+station,station_id,setting,period,tmin_c,tmax_c,tmean_c
+Alicante,8025,urban coast,1971-2000,12.53,23.06,17.80
+Alicante,8025,urban coast,1981-2010,13.13,23.32,18.23
+Alicante,8025,urban coast,1991-2020,13.48,23.51,18.50
+Alicante-Elche Airport,8019,open coastal site,1971-2000,13.05,22.95,18.00
+Alicante-Elche Airport,8019,open coastal site,1981-2010,13.30,23.16,18.23
+Alicante-Elche Airport,8019,open coastal site,1991-2020,13.53,23.25,18.39
+Albacete,8175,inland,1981-2010,8.55,21.48,15.02
+Albacete,8175,inland,1991-2020,8.93,21.85,15.39
